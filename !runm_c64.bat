@@ -1,0 +1,1 @@
+D:\Commodore\GTK3VICE-3.9-win64\GTK3VICE-3.9-win64\bin\x64sc -default -rsdev1 "127.0.0.1:25232" -rsdev1baud "2400" -rsdev1ip232 -rsdev2 "127.0.0.1:25232" -rsdev2ip232 -rsuserbaud "1200" -rsuserdev "1" -userportdevice "2" -ntsc
